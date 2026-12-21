@@ -58,7 +58,7 @@ def check_channel(channel, previous):
     result = probe(chosen)
     checks = [{"url": chosen, "result": result}]
     # Do not try alternative URLs to get around an access denial.
-    if result in ("http_404", "http_410", "not_hls", "network_or_invalid"):
+    if result in ("http_400", "http_404", "http_410", "not_hls", "network_or_invalid"):
         for alternative in urls:
             if alternative == chosen:
                 continue
