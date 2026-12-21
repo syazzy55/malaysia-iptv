@@ -1,0 +1,113 @@
+{
+  "notes": "Publicly documented candidate URLs for free-to-air channels. No login, cookies, access tokens, referer spoofing or DRM bypass. Availability and permission for external playback are not guaranteed. If denied, respect broadcaster restrictions.",
+  "source": "https://github.com/FreemediaMY/FreemediaMY/blob/main/FreewatchMY",
+  "epg_url": "https://freeview.github.io/iptv/epg/tv.xml",
+  "channels": [
+    {
+      "name": "TV1",
+      "id": "TV1",
+      "group": "RTM",
+      "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/RTM1.png",
+      "website": "https://rtmklik.rtm.gov.my/",
+      "urls": [
+        "https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/index.m3u8?id=1",
+        "https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/playlist.m3u8?id=1"
+      ]
+    },
+    {
+      "name": "TV2",
+      "id": "TV2",
+      "group": "RTM",
+      "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/RTM2.png",
+      "website": "https://rtmklik.rtm.gov.my/",
+      "urls": [
+        "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/index.m3u8?id=2",
+        "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2"
+      ]
+    },
+    {
+      "name": "TV Okey",
+      "id": "Okey",
+      "group": "RTM",
+      "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/RTM_Okey.png",
+      "website": "https://rtmklik.rtm.gov.my/",
+      "urls": [
+        "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/index.m3u8?id=3",
+        "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3"
+      ]
+    },
+    {
+      "name": "Sukan RTM",
+      "id": "Sukan RTM",
+      "group": "RTM",
+      "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/Sukan_RTM.png",
+      "website": "https://rtmklik.rtm.gov.my/",
+      "urls": [
+        "https://d25tgymtnqzu8s.cloudfront.net/smil:sukan/index.m3u8?id=4",
+        "https://d25tgymtnqzu8s.cloudfront.net/smil:sukan/playlist.m3u8?id=4"
+      ]
+    },
+    {
+      "name": "Berita RTM",
+      "id": "Berita RTM",
+      "group": "RTM",
+      "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/Berita_RTM.png",
+      "website": "https://rtmklik.rtm.gov.my/",
+      "urls": [
+        "https://d25tgymtnqzu8s.cloudfront.net/smil:berita/index.m3u8?id=5",
+        "https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5"
+      ]
+    },
+    {
+      "name": "TV6",
+      "id": "TV6",
+      "group": "RTM",
+      "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/RTM6.png",
+      "website": "https://rtmklik.rtm.gov.my/",
+      "urls": [
+        "https://d25tgymtnqzu8s.cloudfront.net/smil:tv6/index.m3u8?id=6",
+        "https://d25tgymtnqzu8s.cloudfront.net/smil:tv6/playlist.m3u8?id=6"
+      ]
+    },
+    {
+      "name": "TV3",
+      "id": "TV3",
+      "group": "Media Prima",
+      "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/MPB_3.png",
+      "website": "https://www.tonton.com.my/",
+      "urls": [
+        "https://tonton-live-switch-ssar.akamaized.net/stream-tv3/master.m3u8?bpkio_serviceid=6c0958d82a830a02ca0936d9cfab8311"
+      ]
+    },
+    {
+      "name": "DidikTV KPM",
+      "id": "DidikTVKPM",
+      "group": "Media Prima",
+      "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/MPB_7.png",
+      "website": "https://www.tonton.com.my/",
+      "urls": [
+        "https://tonton-live-switch-ssar.akamaized.net/stream-ntv7/master.m3u8?bpkio_serviceid=6c0958d82a830a029c72673202bd4846"
+      ]
+    },
+    {
+      "name": "8TV",
+      "id": "8TV",
+      "group": "Media Prima",
+      "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/MPB_8.png",
+      "website": "https://www.tonton.com.my/",
+      "urls": [
+        "https://tonton-live-switch-ssar.akamaized.net/stream-8tv/master.m3u8?bpkio_serviceid=6c0958d82a830a02e2fe99cb3eff9bcf"
+      ]
+    },
+    {
+      "name": "TV9",
+      "id": "TV9",
+      "group": "Media Prima",
+      "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/MPB_9.png",
+      "website": "https://www.tonton.com.my/",
+      "urls": [
+        "https://tonton-live-switch-ssar.akamaized.net/stream-tv9/master.m3u8?bpkio_serviceid=6c0958d82a830a02c91ce241c1aad7d5"
+      ]
+    }
+  ]
+}
