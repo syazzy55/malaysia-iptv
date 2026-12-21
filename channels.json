@@ -76,8 +76,10 @@
       "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/MPB_3.png",
       "website": "https://www.tonton.com.my/",
       "urls": [
-        "https://tonton-live-switch-ssar.akamaized.net/stream-tv3/master.m3u8?bpkio_serviceid=6c0958d82a830a02ca0936d9cfab8311"
-      ]
+        "https://tonton-live-switch-ssar.akamaized.net/stream-tv3/master.m3u8?bpkio_serviceid=6c0958d82a830a02ca0936d9cfab8311",
+        "https://tonton-live-ssai.akamaized.net/live/2dd2b7cd-1b34-4871-b669-57b5c9beca23/cmaf.isml/.m3u8"
+      ],
+      "alternative_reference": "https://github.com/weareblahs/freeview/blob/main/mytv_broadcasting.m3u8"
     },
     {
       "name": "DidikTV KPM",
@@ -86,8 +88,10 @@
       "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/MPB_7.png",
       "website": "https://www.tonton.com.my/",
       "urls": [
-        "https://tonton-live-switch-ssar.akamaized.net/stream-ntv7/master.m3u8?bpkio_serviceid=6c0958d82a830a029c72673202bd4846"
-      ]
+        "https://tonton-live-switch-ssar.akamaized.net/stream-ntv7/master.m3u8?bpkio_serviceid=6c0958d82a830a029c72673202bd4846",
+        "https://tonton-live-ssai.akamaized.net/live/0e27ef78-4cc9-4c62-bec9-5c946c9e7354/cmaf.isml/.m3u8"
+      ],
+      "alternative_reference": "https://github.com/weareblahs/freeview/blob/main/mytv_broadcasting.m3u8"
     },
     {
       "name": "8TV",
@@ -96,8 +100,10 @@
       "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/MPB_8.png",
       "website": "https://www.tonton.com.my/",
       "urls": [
-        "https://tonton-live-switch-ssar.akamaized.net/stream-8tv/master.m3u8?bpkio_serviceid=6c0958d82a830a02e2fe99cb3eff9bcf"
-      ]
+        "https://tonton-live-switch-ssar.akamaized.net/stream-8tv/master.m3u8?bpkio_serviceid=6c0958d82a830a02e2fe99cb3eff9bcf",
+        "https://tonton-live-ssai.akamaized.net/live/a884c33b-6b11-4433-8bf9-a8899939e224/cmaf.isml/.m3u8"
+      ],
+      "alternative_reference": "https://github.com/weareblahs/freeview/blob/main/mytv_broadcasting.m3u8"
     },
     {
       "name": "TV9",
@@ -106,8 +112,10 @@
       "logo": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/MPB_9.png",
       "website": "https://www.tonton.com.my/",
       "urls": [
-        "https://tonton-live-switch-ssar.akamaized.net/stream-tv9/master.m3u8?bpkio_serviceid=6c0958d82a830a02c91ce241c1aad7d5"
-      ]
+        "https://tonton-live-switch-ssar.akamaized.net/stream-tv9/master.m3u8?bpkio_serviceid=6c0958d82a830a02c91ce241c1aad7d5",
+        "https://tonton-live-ssai.akamaized.net/live/2020783a-0303-401a-9c92-b7c3c9108c0b/cmaf.isml/.m3u8"
+      ],
+      "alternative_reference": "https://github.com/weareblahs/freeview/blob/main/mytv_broadcasting.m3u8"
     }
   ]
 }
