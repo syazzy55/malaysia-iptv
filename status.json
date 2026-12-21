@@ -1,0 +1,62 @@
+{
+  "checked_at_utc": null,
+  "total": 10,
+  "manifest_ok": null,
+  "method": "Initial candidate playlist; no live checks have run.",
+  "channels": [
+    {
+      "id": "TV1",
+      "name": "TV1",
+      "result": "pending"
+    },
+    {
+      "id": "TV2",
+      "name": "TV2",
+      "result": "pending"
+    },
+    {
+      "id": "Okey",
+      "name": "TV Okey",
+      "result": "pending"
+    },
+    {
+      "id": "Sukan RTM",
+      "name": "Sukan RTM",
+      "result": "pending"
+    },
+    {
+      "id": "Berita RTM",
+      "name": "Berita RTM",
+      "result": "pending"
+    },
+    {
+      "id": "TV6",
+      "name": "TV6",
+      "result": "pending"
+    },
+    {
+      "id": "TV3",
+      "name": "TV3",
+      "result": "pending"
+    },
+    {
+      "id": "DidikTVKPM",
+      "name": "DidikTV KPM",
+      "result": "pending"
+    },
+    {
+      "id": "8TV",
+      "name": "8TV",
+      "result": "pending"
+    },
+    {
+      "id": "TV9",
+      "name": "TV9",
+      "result": "pending"
+    }
+  ],
+  "epg": {
+    "state": "pending",
+    "matched_ids": []
+  }
+}
